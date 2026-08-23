@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+const root=path.resolve(new URL('..',import.meta.url).pathname);
+assert.ok(fs.existsSync(path.join(root,'src/worker.js')));
+assert.ok(fs.existsSync(path.join(root,'wrangler.toml')));
+assert.ok(fs.existsSync(path.join(root,'../dist/index.html')));
+assert.match(fs.readFileSync(path.join(root,'../dist/index.html'),'utf8'),/DocuFlux/);
+assert.match(fs.readFileSync(path.join(root,'../dist/logo.svg'),'utf8'),/<svg/);
+console.log('PASS: DocuFlux Cloudflare worker/static structure');

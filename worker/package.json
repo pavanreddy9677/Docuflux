@@ -1,0 +1,1 @@
+{"name":"docuflux-cloudflare","private":true,"type":"module","scripts":{"dev":"wrangler dev","deploy":"wrangler deploy","test":"node tests/test.mjs"},"devDependencies":{"wrangler":"latest"}}

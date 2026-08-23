@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DocuFlux — free online PDF, document, image and OCR tools with batch processing.">
+<meta name="theme-color" content="#f6f8ff"><title>DocuFlux — Free Online Document Tools</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" aria-label="DocuFlux home"><img src="/logo.svg" alt=""><span>DocuFlux<small>Every Document. One Place.</small></span></a>
+  <nav class="main-nav">
+    <a class="active" href="#home">⌂&nbsp; Home</a><a href="#tools">All Tools</a><a href="#tools">PDF Tools⌄</a><a href="#tools">Converters⌄</a><a href="#tools">AI & OCR⌄</a><a href="#tools">Batch</a><a href="#tools">Pricing <b>Free</b></a>
+  </nav>
+  <div class="nav-actions"><button class="icon-btn" aria-label="Search" onclick="document.querySelector('#search').focus()">⌕</button><button id="theme" class="icon-btn" aria-label="Toggle theme">☼</button><button class="icon-btn" aria-label="Language">◎</button><button class="sign-in">Sign In</button><a class="get-started" href="#tools">♙&nbsp; Get Started</a></div>
+</header>
+<main id="home">
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Free Online<br><span>Document Tools</span></h1>
+    <p>Convert, edit, merge, split, compress and organize your files. Fast, private and free — built for everyday document work.</p>
+    <div class="feature-row"><span>ϟ Super Fast</span><span>♢ Privacy First</span><span>☁ Browser Based</span><span>▣ Secure</span><span>▯ All Devices</span></div>
+    <div class="hero-actions"><a class="btn primary" href="#tools">⇧&nbsp; Explore All Tools <span>→</span></a><button class="btn ghost" id="heroUpload">▶&nbsp; Start with Files</button></div>
+    <div class="stats"><div><strong>25+</strong><small>Free Tools</small></div><div><strong>100%</strong><small>Browser Based</small></div><div><strong>Zero</strong><small>File Storage</small></div><div><strong>Global</strong><small>CDN Network</small></div></div>
+  </div>
+  <div class="hero-visual">
+    <div class="file-orbit"><i class="file pdf">PDF</i><i class="file word">W</i><i class="file excel">X</i><i class="file ppt">P</i><i class="file image">▧</i><i class="file txt">TXT</i><div class="brand-orb"><img src="/logo.svg" alt="DocuFlux"></div><span class="ocr">✦ AI OCR</span></div>
+    <div class="upload-card"><h3>✣ Start Now - Drag & Drop</h3><div class="upload-zone" id="uploadZone"><div class="cloud">☁</div><strong>Drop files here or click to upload</strong><small>PDF, Word, Excel, PowerPoint, Images, TXT</small><small>(Max 100MB per file)</small><button class="upload-btn" id="dropBrowse">▣&nbsp; Choose Files</button></div><div class="works"><span>Works with:</span><i>PDF</i><i>DOCX</i><i>XLSX</i><i>PPTX</i><i>JPG</i><i>PNG</i><i>TXT</i></div></div>
+  </div>
+</section>
+<section class="section popular" id="tools"><div class="section-title"><div><h2>🔥 Popular Tools</h2><p>Most-used document workflows, ready when you are.</p></div><a href="#all-tools">View All Tools →</a></div><div class="popular-grid"><button class="tool-mini" data-tool="pdfword"><span class="tool-icon blue">W</span><span><b>PDF to Word</b><small>Convert PDF to editable Word</small><em>Popular</em></span></button><button class="tool-mini" data-tool="merge"><span class="tool-icon red">⌘</span><span><b>Merge PDF</b><small>Combine multiple PDFs</small><em>Fast</em></span></button><button class="tool-mini" data-tool="split"><span class="tool-icon purple">✂</span><span><b>Split PDF</b><small>Extract pages from PDF</small><em>Easy</em></span></button><button class="tool-mini" data-tool="compress"><span class="tool-icon green">⌗</span><span><b>Compress PDF</b><small>Reduce file size</small><em>Save Space</em></span></button><button class="tool-mini" data-tool="jpgpdf"><span class="tool-icon violet">▧</span><span><b>Images to PDF</b><small>Create PDF from images</small><em>Multi</em></span></button><button class="tool-mini" data-tool="receipt"><span class="tool-icon emerald">▤</span><span><b>Receipt to Excel</b><small>Extract receipt data</small><em>OCR</em></span></button></div></section>
+<section class="section all-tools" id="all-tools"><div class="section-title"><div><h2>▦ All Tools</h2><p>Everything you need for your documents.</p></div><label class="search"><span>⌕</span><input id="search" placeholder="Search tools..." aria-label="Search tools"></label></div><div class="filters"><button class="filter active">All</button><button class="filter">PDF</button><button class="filter">Convert</button><button class="filter">Edit</button><button class="filter">OCR</button><button class="filter">Batch</button><button class="filter">Images</button></div><div id="grid" class="grid"></div></section>
+<section id="drop" class="drop"><div class="drop-icon">↑</div><div><strong>Drop your files here</strong><p>Process one file or batch multiple files at once.</p></div><button class="btn primary" id="dropBrowse2">Choose files</button></section>
+<section class="section how" id="how"><div class="section-title"><div><div class="kicker">HOW IT WORKS</div><h2>Simple. Fast. One place.</h2></div></div><div class="steps"><article><b>01</b><h3>Pick a tool</h3><p>Choose the exact document job you need.</p></article><article><b>02</b><h3>Add one or many files</h3><p>Use drag-and-drop or batch selection.</p></article><article><b>03</b><h3>Download your result</h3><p>Supported operations run directly in your browser.</p></article></div></section>
+<section class="privacy" id="privacy"><div><div class="kicker">PRIVACY FIRST</div><h2>Your files are yours.</h2><p>DocuFlux is designed around browser-first processing. The free launch does not require an account, and supported local operations do not send document contents to our server.</p></div><div class="privacy-badge">🔒<span>Local-first<br><small>No account required</small></span></div></section>
+</main><footer><div class="footer-brand"><img src="/logo.svg" alt=""> <strong>DocuFlux</strong><small>Every Document. One Place.</small></div><span>© 2026 DocuFlux · Free launch edition</span><span>No file storage · Global CDN · Free to use</span></footer>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="panel"><button class="close" id="close" aria-label="Close">×</button><div id="work"></div></div></div>
+<script src="/app.js"></script>
+<script>document.querySelectorAll('.tool-mini').forEach(b=>b.addEventListener('click',()=>openTool(b.dataset.tool)));document.querySelector('#dropBrowse2').onclick=()=>document.querySelector('#dropBrowse').click();document.querySelector('#uploadZone').onclick=e=>{if(e.target.id!=='dropBrowse')document.querySelector('#dropBrowse').click()};document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');});</script>
+</body></html>
